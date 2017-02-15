@@ -2,7 +2,7 @@
 
 ## Troubleshooting
 
-### Something Does Not Work as Expected. What can I do?
+### Something Does Not Work as Expected. What can I Do?
 
 If you have trouble with the LaTeX  bundle, then please try the following steps.
 
