@@ -26,7 +26,7 @@ $HOME/Library/Application Support/TextMate/Managed/Bundles/LaTeX.tmbundle
 /Users/rene/Library/Application Support/TextMate/Managed/Bundles/LaTeX.tmbundle
 ```
 
-. If the command prints other directories, then please remove them. After that restart TextMate and check if your problem persists.
+. If the command prints other directories, then please remove them. After that restart TextMate (<kbd>^</kbd> + <kbd>⌘</kbd>  + <kbd>Q</kbd>) and check if your problem persists.
 
 #### Revert to Defaults
 
