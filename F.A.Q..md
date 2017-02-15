@@ -9,7 +9,7 @@ If you have trouble with the LaTeX  bundle, then please try the following steps.
 #### Remove Bundle Modifications
 
 Make sure that you only have a single version of the LaTeX bundle. For that purpose, please open Terminal (located in `/Applications/Utilities`) and enter the following command:
- 
+
 ```sh
 mdfind -name '"latex.tmbundle"c' | grep -iE '\.tmbundle$'
 ```
