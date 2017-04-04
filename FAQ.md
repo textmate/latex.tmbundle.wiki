@@ -1,3 +1,9 @@
+# General
+
+## Do I Need to Modify the PATH Variable for This Bundle?
+
+No. All bundle commands should also work if `PATH` does not contain the location of the TeX commands.
+
 # Troubleshooting
 
 ## Something Does Not Work as Expected. What can I Do?
