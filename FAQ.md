@@ -4,6 +4,23 @@
 
 No. All bundle commands should also work if `PATH` does not contain the location of the TeX commands.
 
+## How Can I Test Changes to the Bundle That Are Not Deployed Yet?
+
+In general the LaTeX Bundle you installed under “TextMate“ → “Preferences” → “Bundles” should contain more or less the same code as this repository. However, there might be a short time when the latest updates are not deployed yet. In this situation you can use the latest version of the bundle using the following steps:
+
+1. Go to the main [LaTeX Bundle page](https://github.com/textmate/latex.tmbundle)
+2. Click on the green “Code” button 
+3. Click on “Download ZIP”
+4. Unzip the ZIP you downloaded in step 3
+5. Rename the unzipped directory to “LaTeX.tmbundle”
+6. Open “Finder”
+7. Click on “Go” → “Go to Folder…”
+8. Enter the text `~/Library/Application Support/TextMate/Managed/Bundles` and press <kdb>⏎</kbd>
+9. Replace “LaTeX.tmbundle” in the directory `Library/Application Support/TextMate/Managed/Bundles` in your home directory with the Bundle from step 5
+10. Restart TextMate
+
+After you followed the steps abobe you do not need to worry that you will be stuck with an old version of the bundle, since an update of the LaTeX Bundle (under “TextMate“ → “Preferences” → “Bundles”) will overwrite your manual changes.
+
 # Troubleshooting
 
 ## Something Does Not Work as Expected. What can I Do?
