@@ -18,7 +18,7 @@ In general the LaTeX Bundle you installed under “TextMate“ → “Preference
 8. Enter the text `~/Library/Application Support/TextMate/Managed/Bundles` and press <kdb>⏎</kbd>
 9. Replace “LaTeX.tmbundle” in the directory `Library/Application Support/TextMate/Managed/Bundles` in your home directory with the Bundle from step 5
 10. Restart TextMate
-(11. If you get an error saying "check_open cannot be verified") you open the control panel, go to Security and search for a button that explicitly allows you to start check_open.)
+11. (If you get an error saying "check_open cannot be verified") you open the control panel, go to Security and search for a button that explicitly allows you to start check_open.)
 
 After you followed the steps abobe you do not need to worry that you will be stuck with an old version of the bundle, since an update of the LaTeX Bundle (under “TextMate“ → “Preferences” → “Bundles”) will overwrite your manual changes.
 
